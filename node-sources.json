@@ -1574,10 +1574,10 @@
     },
     {
         "type": "file",
-        "url": "https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.4.1.tgz",
-        "sha512": "e50f615969ec13b505d71001587a51c2a1a2c8e46b3fda3fac989fb7fed5f30a0ffe4495176d56f9b3fd1bb721f1077ba67783594324ea191fa4ba63702ff802",
-        "dest-filename": "615969ec13b505d71001587a51c2a1a2c8e46b3fda3fac989fb7fed5f30a0ffe4495176d56f9b3fd1bb721f1077ba67783594324ea191fa4ba63702ff802",
-        "dest": "flatpak-node/npm-cache/_cacache/content-v2/sha512/e5/0f"
+        "url": "https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.5.0.tgz",
+        "sha512": "7626d4cb59ca5116035d132f8cd93875e01b4d9e633d0f30084e27a25b79c678abc96817438b0ad869055e85e51db45d3f37d9a6d663f790512df6a503b9bfd9",
+        "dest-filename": "d4cb59ca5116035d132f8cd93875e01b4d9e633d0f30084e27a25b79c678abc96817438b0ad869055e85e51db45d3f37d9a6d663f790512df6a503b9bfd9",
+        "dest": "flatpak-node/npm-cache/_cacache/content-v2/sha512/76/26"
     },
     {
         "type": "file",
@@ -2292,13 +2292,6 @@
         "sha512": "c2f52306d48637bfbb4a3369abff4cd93837e745190f7abad881592db4404756d23250a8d5969e5be049f83d3dd1ee2120864b05c4c359ee0c8788ef5036a3cd",
         "dest-filename": "2306d48637bfbb4a3369abff4cd93837e745190f7abad881592db4404756d23250a8d5969e5be049f83d3dd1ee2120864b05c4c359ee0c8788ef5036a3cd",
         "dest": "flatpak-node/npm-cache/_cacache/content-v2/sha512/c2/f5"
-    },
-    {
-        "type": "file",
-        "url": "https://registry.npmjs.org/babel-plugin-react-compiler/-/babel-plugin-react-compiler-1.0.0.tgz",
-        "sha512": "2319bcb457e828a20f61d0822984ecaaff85778209d0342a3321229a8fa9c5438c511f5c54f9704eb16df40beefb771be99a77980ce5fadd4cac6d9fc712acc7",
-        "dest-filename": "bcb457e828a20f61d0822984ecaaff85778209d0342a3321229a8fa9c5438c511f5c54f9704eb16df40beefb771be99a77980ce5fadd4cac6d9fc712acc7",
-        "dest": "flatpak-node/npm-cache/_cacache/content-v2/sha512/23/19"
     },
     {
         "type": "file",
@@ -7644,12 +7637,6 @@
     },
     {
         "type": "inline",
-        "contents": "397f77f02b48690ce6646c9b5db38caf0849d080\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/babel-plugin-react-compiler/-/babel-plugin-react-compiler-1.0.0.tgz\", \"integrity\": \"sha512-Ixm8tFfoKKIPYdCCKYTsqv+Fd4IJ0DQqMyEimo+pxUOMUR9cVPlwTrFt9Avu+3cb6Zp3mAzl+t1MrG2fxxKsxw==\", \"time\": 0, \"size\": 675115, \"metadata\": {\"url\": \"https://registry.npmjs.org/babel-plugin-react-compiler/-/babel-plugin-react-compiler-1.0.0.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
-        "dest-filename": "8d2f91b0352500d9017aa2dd717fee0184cf76814b92ead7daa0772c52ba",
-        "dest": "flatpak-node/npm-cache/_cacache/index-v5/de/c9"
-    },
-    {
-        "type": "inline",
         "contents": "3a15fef499a95c2aa8c88360d269557fddd9f64f\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/simplex-noise/-/simplex-noise-4.0.3.tgz\", \"integrity\": \"sha512-qSE2I4AngLQG7BXqoZj51jokT4WUXe8mOBrvfOXpci8+6Yu44+/dD5zqDpOx3Ux792eamTd2lLcI8jqFntk/lg==\", \"time\": 0, \"size\": 15885, \"metadata\": {\"url\": \"https://registry.npmjs.org/simplex-noise/-/simplex-noise-4.0.3.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
         "dest-filename": "392312ff8274609304c7ff0eb5d57de2376a8c6ac98e253ec22ea122b049",
         "dest": "flatpak-node/npm-cache/_cacache/index-v5/35/05"
@@ -8343,6 +8330,12 @@
         "contents": "5acd94467e7e4ffe6f9eefac82427f971731bc91\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz\", \"integrity\": \"sha512-RpPp0asT/6ufRm//AJVwpViZbGM/MkjQFxJccQRHmISF/22NBtsHqAWmL+/pmkPWoIUJdWyeVleTl1wydHATVQ==\", \"time\": 0, \"size\": 3544, \"metadata\": {\"url\": \"https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
         "dest-filename": "56650f5bc12796ecded6466ff19c2602e55fd11754affb78cb918f3f98e8",
         "dest": "flatpak-node/npm-cache/_cacache/index-v5/7a/a1"
+    },
+    {
+        "type": "inline",
+        "contents": "5acdcdf0b05ee334c68503d67153e063284b3ec3\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.5.0.tgz\", \"integrity\": \"sha512-dibUy1nKURYDXRMvjNk4deAbTZ5jPQ8wCE4nolt5xniryWgXQ4sK2GkFXoXlHbRdPzfZptZj95BRLfalA7m/2Q==\", \"time\": 0, \"size\": 3725, \"metadata\": {\"url\": \"https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.5.0.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
+        "dest-filename": "490369fbb9184ddc1c282f46c8a4aeb319898a6d6924a40a411b68262c6b",
+        "dest": "flatpak-node/npm-cache/_cacache/index-v5/aa/76"
     },
     {
         "type": "inline",
@@ -9153,12 +9146,6 @@
         "contents": "823d5419d195e9c85890c7de0e9c05e270bc71c6\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz\", \"integrity\": \"sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==\", \"time\": 0, \"size\": 6681, \"metadata\": {\"url\": \"https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
         "dest-filename": "3dc9cfa8ed72b5329a97236a6f169606a8344ca21f60a8677b3ad62c5382",
         "dest": "flatpak-node/npm-cache/_cacache/index-v5/b2/82"
-    },
-    {
-        "type": "inline",
-        "contents": "8288ee773d2e903fa577e931769e9666bfe23b68\t{\"key\": \"make-fetch-happen:request-cache:https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.4.1.tgz\", \"integrity\": \"sha512-5Q9hWWnsE7UF1xABWHpRwqGiyORrP9o/rJift/7V8woP/kSVF21W+bP9G7ch8Qd7pneDWUMk6hkfpLpjcC/4Ag==\", \"time\": 0, \"size\": 3479, \"metadata\": {\"url\": \"https://registry.npmjs.org/@tauri-apps/plugin-clipboard-manager/-/plugin-clipboard-manager-2.4.1.tgz\", \"reqHeaders\": {}, \"resHeaders\": {}}}",
-        "dest-filename": "e0c73f702895b977d8a7660b92c35e31accc2279825563e1bcf362233f8a",
-        "dest": "flatpak-node/npm-cache/_cacache/index-v5/b8/df"
     },
     {
         "type": "inline",
