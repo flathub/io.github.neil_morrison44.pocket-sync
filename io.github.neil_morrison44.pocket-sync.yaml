@@ -28,10 +28,10 @@ modules:
     sources:
       - type: git
         url: https://github.com/neil-morrison44/pocket-sync
-        tag: v7.3.0
+        tag: v7.4.0
         x-checker-data:
           type: git
-        commit: 75ec334b126934507dcfa2631ed16e27b79eb796
+        commit: fb1ebbac8a4ec0058cc1a9c51e0879a596767eee
       # Generated with:
       # npm i --package-lock-only --legacy-peer-deps
       # .../flatpak-builder-tools/node/flatpak-node-generator.py npm package-lock.json
